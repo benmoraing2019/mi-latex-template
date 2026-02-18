@@ -1,0 +1,30 @@
+{
+  "name": "LaTeX Thesis Environment",
+  "image": "qmcgaw/latexdevcontainer:latest",
+
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        // --- Herramientas de LaTeX ---
+        "James-Yu.latex-workshop",  // Compilación y vista previa
+        "valentjn.vscode-ltex",     // Corrector gramatical (opcional)
+        
+        // --- GitHub Copilot ---
+        "GitHub.copilot",           // Autocompletado mientras escribes
+        "GitHub.copilot-chat"       // Chat lateral para generar texto o corregir
+      ],
+      "settings": {
+        // Configuración para mantener limpia la carpeta src
+        "latex-workshop.latex.outDir": "./out",
+        "latex-workshop.view.pdf.viewer": "tab",
+        "latex-workshop.latex.autoBuild.run": "onFileChange"
+      }
+    }
+  },
+
+  // Mapeo de puertos (opcional, por si levantas un servidor local de algo)
+  // "forwardPorts": [],
+
+  // Usuario predeterminado (vscode o root, depende de la imagen, root suele ser default aquí)
+  "remoteUser": "root" 
+}

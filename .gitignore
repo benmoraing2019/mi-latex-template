@@ -1,0 +1,12 @@
+# Ignorar carpeta de salida
+out/
+.devcontainer/post-create-command.sh
+
+# Temporales de LaTeX (por si acaso se generan fuera)
+*.aux
+*.log
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.pdf
+!src/figures/*.pdf  # Pero NO ignorar los PDFs que sean figuras
